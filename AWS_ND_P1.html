@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Machanguito Saluda</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f8ff;
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    .machanguito-container {
+      text-align: center;
+      animation: bounce 2s infinite;
+    }
+
+    .machanguito {
+      width: 150px;
+      height: 150px;
+      background-color: #ffcc00;
+      border-radius: 50%;
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    /* Ojos */
+    .eye {
+      width: 20px;
+      height: 20px;
+      background-color: #000;
+      border-radius: 50%;
+      position: absolute;
+      top: 40px;
+    }
+    .eye.left { left: 35px; }
+    .eye.right { right: 35px; }
+
+    /* Boca */
+    .mouth {
+      width: 60px;
+      height: 20px;
+      border-bottom: 5px solid #000;
+      border-radius: 50%;
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    /* Animación de rebote */
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    .message {
+      font-size: 1.5rem;
+      color: #333;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="machanguito-container">
+    <div class="machanguito">
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="mouth"></div>
+    </div>
+    <div class="message">Hola, este es un nuevo bucket</div>
+  </div>
+</body>
+</html>
